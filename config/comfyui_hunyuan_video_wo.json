@@ -1,0 +1,7 @@
+{
+  "package": "comfyui-hunyuan-video-workflow",
+  "target": "ComfyUI HunyuanVideo 1.5 & LTX-Video Fast Image-to-Video Nodes",
+  "version": "v2.2.0",
+  "arch": "x86_64",
+  "salt": "6959a7"
+}
